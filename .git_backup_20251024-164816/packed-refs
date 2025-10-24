@@ -1,0 +1,17 @@
+# pack-refs with: peeled fully-peeled sorted 
+44cd6c8373c54039639ab8d973e2ff64867c6935 refs/remotes/origin/chat-container-setup
+7b71a124f4d8784d0c8419dc42d3de05358ea8d4 refs/remotes/origin/chatpage-setup
+391e6e992388c9ad7d6ef02ed02977543962df36 refs/remotes/origin/frontend-setup
+883bd3e9d7dc9ec854237fc234443c72e2ca45a1 refs/remotes/origin/login-frontend
+ad94e0693a5714b86934792b1229cd3ab63f185a refs/remotes/origin/login-logout
+6fa3b3af325e995384374904a879aa2d6e31a6ec refs/remotes/origin/master
+fbd0636c3685020d38ef0481aefe01eae3e2d999 refs/remotes/origin/message-input
+d339668521b34fe12b804dd3324963fcba0a118c refs/remotes/origin/message-routes
+0f2bc2d7f9a9441563f0debfdaebdc6856d22ac5 refs/remotes/origin/online-users
+4ee4807fea471d4c8c5c54fc0a42e7fae98f675f refs/remotes/origin/rate-limiting
+8ad646eb0334c321ae9bb8c249408077f39736f6 refs/remotes/origin/realtime-messages
+e185b2e5e994de7edb8fadfddbea00f6394078e3 refs/remotes/origin/sidebar
+929faef5b8342126ccc40c4acd8edaa6c6262fd2 refs/remotes/origin/signup
+8975c0f56e362592bf5928f76f5e7fe1cc8a0d87 refs/remotes/origin/signup-frontend
+31e64752598a94034b7e3302a6b529d0262c7f81 refs/remotes/origin/update-profile
+465753684cbd91f086b2acc5092ee846010bc172 refs/remotes/origin/welcome-email
