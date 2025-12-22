@@ -326,9 +326,9 @@ MIT License - Feel free to use this project for learning, portfolios, or as a st
 ## 👤 Contact
 
 **Ammannaidu**
-- 📧 Email: ammannaidu228@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/ammannaidu](https://linkedin.com/in/ammannaidu)
-- 🐙 GitHub: [@Ammannaidu-228](https://github.com/Ammannaidu-228)
+- 📧 Email: ammannaidu.dev@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/ammannaidu](https://www.linkedin.com/in/ammannaidu-gollapalli-4591a639b/)
+- 🐙 GitHub: [@Ammannaidu-228](https://github.com/Ammannaidu-228/milo-dev)
 - 🌐 Live App: [milo.ammannaidu.dev](https://milo.ammannaidu.dev)
 
 ---
