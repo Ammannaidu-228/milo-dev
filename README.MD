@@ -1,17 +1,17 @@
-# 💬 Chatify — Real-Time Chat Application
+# 💬 Milo — Moments In, Let's Out
 
-![Chatify Banner](client/public/screenshot-for-readme.png)
+![Milo Application](client/public/screenshot-for-readme.png)
 
-A production-ready, full-stack real-time chat application featuring JWT authentication, Socket.IO messaging, email integration, image uploads, and a modern React interface. Built to demonstrate end-to-end software engineering: architecture, security, deployment, and scalability.
+**Milo** is a production-ready, full-stack real-time chat application where moments are shared and connections are made. Built with modern web technologies, featuring JWT authentication, Socket.IO real-time messaging, email integration, and a beautiful warm-themed UI designed for meaningful conversations.
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success)](YOUR_DEMO_URL)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://milo.ammannaidu.dev)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 ---
 
 ## 🎯 Project Overview
 
-**Chatify** showcases production-grade full-stack development with emphasis on:
+**Milo** (Moments In, Let's Out) is a modern chat platform focused on meaningful connections and moment-sharing. The application showcases production-grade full-stack development with emphasis on:
 - **Real-time Architecture**: WebSocket infrastructure with Socket.IO for instant messaging
 - **Security First**: JWT authentication with HTTP-only cookies, CORS configuration, rate limiting
 - **Modern DevOps**: Monorepo structure with split deployment strategy (CDN + persistent server)
@@ -24,13 +24,14 @@ A production-ready, full-stack real-time chat application featuring JWT authenti
 ## ✨ Key Features
 
 ### Core Functionality
-- 🔐 **Custom JWT Authentication** — Secure, HTTP-only cookie-based auth (no third-party providers)
-- ⚡ **Real-Time Messaging** — Instant delivery via Socket.IO with connection state management
-- 👥 **Online Presence** — Live user status indicators and activity tracking
-- 📧 **Welcome Emails** — Automated onboarding flow using Resend/Nodemailer
-- 🖼️ **Image Uploads** — Profile pictures and media sharing via Cloudinary
+- 🔐 **Custom JWT Authentication** — Secure, HTTP-only cookie-based auth with email/password login
+- ⚡ **Real-Time Messaging** — Instant message delivery via Socket.IO with connection state management
+- 👥 **Online Presence** — Live user status indicators showing who's available to chat
+- 📧 **Welcome Emails** — Automated onboarding emails when users create accounts
+- 🖼️ **Image Uploads** — Profile pictures and media sharing via Cloudinary CDN
 - 🔔 **Notifications** — Sound alerts and typing indicators (with user toggle)
-- 🛡️ **API Rate Limiting** — Arcjet-powered protection against abuse
+- 🛡️ **API Rate Limiting** — Arcjet-powered protection against abuse and spam
+- 🎨 **Warm Design Theme** — Inviting orange/coral gradient UI that emphasizes connection
 
 ### Technical Highlights
 - 📱 **Responsive Design** — Mobile-first UI built with Tailwind CSS + DaisyUI
@@ -85,8 +86,8 @@ A production-ready, full-stack real-time chat application featuring JWT authenti
 
 1. **Clone and Install**
 ```bash
-git clone https://github.com/yourusername/chatify.git
-cd chatify
+git clone https://github.com/Ammannaidu-228/milo-dev.git
+cd milo-dev
 
 # Install dependencies
 npm install --prefix client
@@ -99,7 +100,7 @@ Create `server/.env`:
 ```env
 PORT=3000
 NODE_ENV=development
-MONGO_URI=mongodb://127.0.0.1:27017/chatify
+MONGO_URI=mongodb://127.0.0.1:27017/milo
 JWT_SECRET=your_super_secret_jwt_key_change_in_production
 
 CLIENT_URL=http://localhost:5173
@@ -108,8 +109,8 @@ CLIENT_URL=http://localhost:5173
 RESEND_API_KEY=re_xxxxxxxxxxxx
 # OR
 EMAIL_APP_PASSWORD=your_gmail_app_password
-EMAIL_FROM=noreply@yourdomain.com
-EMAIL_FROM_NAME=Chatify
+EMAIL_FROM=noreply@milo.ammannaidu.dev
+EMAIL_FROM_NAME=Milo
 
 # Cloudinary
 CLOUDINARY_CLOUD_NAME=your_cloud_name
@@ -173,6 +174,8 @@ Socket.IO requires persistent connections, making serverless functions unsuitabl
    - `VITE_API_URL` = `https://your-render-backend.onrender.com`
 4. Deploy
 
+Your live app will be available at a URL like `https://milo.vercel.app` or your custom domain `https://milo.ammannaidu.dev`
+
 #### Step 3: Verify Cross-Origin Setup
 
 The server automatically configures:
@@ -188,25 +191,25 @@ Test authentication flow to confirm cookies work across domains.
 
 ### Health Check
 ```bash
-curl https://your-backend.onrender.com/hello
+curl https://milo-api.ammannaidu.dev/hello
 # Expected: {"message":"Server is running"}
 ```
 
 ### API Endpoints
 ```bash
 # Signup
-curl -X POST https://your-backend.onrender.com/auth/signup \
+curl -X POST https://milo-api.ammannaidu.dev/auth/signup \
   -H "Content-Type: application/json" \
   -d '{"fullName":"John Doe","email":"john@example.com","password":"securepass123"}'
 
 # Login
-curl -X POST https://your-backend.onrender.com/auth/login \
+curl -X POST https://milo-api.ammannaidu.dev/auth/login \
   -H "Content-Type: application/json" \
   -d '{"email":"john@example.com","password":"securepass123"}' \
   -c cookies.txt
 
 # Get profile (authenticated)
-curl https://your-backend.onrender.com/auth/me \
+curl https://milo-api.ammannaidu.dev/auth/me \
   -b cookies.txt
 ```
 
@@ -215,11 +218,11 @@ curl https://your-backend.onrender.com/auth/me \
 ## 📁 Project Structure
 
 ```
-chatify/
+milo-dev/
 ├── client/                    # React frontend
 │   ├── src/
 │   │   ├── components/       # Reusable UI components
-│   │   ├── pages/           # Route components
+│   │   ├── pages/           # Route components (Login, Home, etc.)
 │   │   ├── lib/
 │   │   │   ├── axios.js     # Axios instance with auth config
 │   │   │   └── socket.js    # Socket.IO client setup
@@ -322,11 +325,11 @@ MIT License - Feel free to use this project for learning, portfolios, or as a st
 
 ## 👤 Contact
 
-**Your Name**
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🐙 GitHub: [@yourusername](https://github.com/yourusername)
-- 🌐 Portfolio: [yourportfolio.com](https://yourportfolio.com)
+**Ammannaidu**
+- 📧 Email: ammannaidu228@gmail.com
+- 💼 LinkedIn: [linkedin.com/in/ammannaidu](https://linkedin.com/in/ammannaidu)
+- 🐙 GitHub: [@Ammannaidu-228](https://github.com/Ammannaidu-228)
+- 🌐 Live App: [milo.ammannaidu.dev](https://milo.ammannaidu.dev)
 
 ---
 
